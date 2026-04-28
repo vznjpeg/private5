@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Twitter Viral Tweets Scraper",
+  "version": "1.0.0",
+  "description": "Scrape and filter viral tweets (80+ likes) from any Twitter account",
+  "permissions": [
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://twitter.com/*",
+    "https://x.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Twitter Viral Scraper"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://twitter.com/*", "https://x.com/*"],
+      "js": ["content-script.js"]
+    }
+  ]
+}

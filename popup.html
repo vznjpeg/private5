@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twitter Viral Scraper</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Twitter Viral Scraper</h1>
+
+    <div class="input-group">
+      <label for="username">Twitter Username:</label>
+      <input
+        type="text"
+        id="username"
+        placeholder="e.g., @username or username"
+        value=""
+      >
+    </div>
+
+    <button id="scrapeBtn" class="btn btn-primary">Scrape Viral Tweets</button>
+
+    <div id="status" class="status"></div>
+
+    <div id="results" class="results-container">
+      <h2>Viral Tweets (80+ likes)</h2>
+      <div id="tweetsList" class="tweets-list"></div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
